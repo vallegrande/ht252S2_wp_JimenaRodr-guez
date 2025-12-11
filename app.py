@@ -36,7 +36,7 @@ class DateTimeEncoder(json.JSONEncoder):
 # ==================== CONFIGURACIÓN DE BASE DE DATOS ====================
 # Diccionario con las credenciales para conectarse a la base de datos MySQL en AWS RDS
 db_config = {
-    'host': 'computadora.chskcq2cswec.us-east-1.rds.amazonaws.com',  # Dirección del servidor de base de datos en la nube
+    'host': 'computadora.cxqe4qssqgre.us-east-1.rds.amazonaws.com',  # Dirección del servidor de base de datos en la nube
     'user': 'admin',  # Usuario de la base de datos
     'password': '123456789jimena',  # Contraseña del usuario
     'database': 'computadora'  # Nombre de la base de datos a usar
